@@ -1,0 +1,2 @@
+1. applied masked auto encoder to handle missing values
+2. applied federated learning so that I can make central model without sharing all the datas
